@@ -141,3 +141,8 @@ Projeto-Kali/
 - [NIST SP 800-63B — Digital Identity Guidelines](https://pages.nist.gov/800-63-3/sp800-63b.html)
 - [Documentação Oficial do Fail2Ban](https://www.fail2ban.org/)
 - [Samba Wiki — Security and Hardening](https://wiki.samba.org/)
+
+---
+
+> **Nota sobre a organização:** A estruturação deste repositório (padronização da pasta `images/`, criação do `.gitignore`, organização da documentação técnica e dos exemplos de *hardening* em `configs/`) foi elaborada com o apoio do assistente de IA **Antigravity**, a partir das evidências e práticas executadas no laboratório pelo autor.
+
