@@ -1,0 +1,28 @@
+# Exemplo de configuração defensiva do Fail2Ban (/etc/fail2ban/jail.local)
+# Objetivo: mitigar tentativas automatizadas de autenticação por meio de
+# bloqueio temporário de IPs após múltiplas falhas consecutivas.
+
+[DEFAULT]
+# Tempo de bloqueio (1 hora)
+bantime  = 1h
+# Janela de observação das falhas (10 minutos)
+findtime = 10m
+# Número máximo de falhas antes do bloqueio
+maxretry = 5
+# Ação padrão via firewall (nftables ou iptables)
+banaction = nftables-multiport
+
+[sshd]
+enabled = true
+port    = ssh
+logpath = %(sshd_log)s
+backend = %(sshd_backend)s
+
+[vsftpd]
+# Recomendação primária: substituir FTP em texto claro por SFTP/SSH.
+# Caso o serviço FTP ainda seja estritamente necessário, aplicar bloqueio:
+enabled  = true
+port     = ftp,ftp-data,ftps,ftps-data
+logpath  = %(vsftpd_log)s
+maxretry = 3
+bantime  = 2h

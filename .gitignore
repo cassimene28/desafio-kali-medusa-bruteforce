@@ -1,0 +1,19 @@
+# Imagens de VMs e arquivos compactados (não versionar no GitHub)
+ISOS/
+PRINTS/
+*.iso
+*.vdi
+*.vmdk
+*.vmem
+*.nvram
+*.vbox
+*.vbox-prev
+*.ova
+*.ovf
+*.7z
+*.zip
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
